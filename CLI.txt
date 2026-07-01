@@ -1,0 +1,7 @@
+cd "C:\Z_Srinu\WorkingDat\Antigravity\LiveData\backend"
+.\venv\Scripts\activate
+uvicorn main:app --reload
+
+
+cd "C:\Z_Srinu\WorkingDat\Antigravity\LiveData\frontend"
+npm run dev
